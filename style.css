@@ -1,0 +1,225 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+/* Image sizing */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nav styles */
+.nav-outer {
+    width:100%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F4F4F4;
+    padding: 0.5rem;
+}
+
+.nav-links {
+    display:flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.nav-links > a {
+    text-decoration: none;
+    font-family: "fustat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    font-size:1.2rem;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s ease;
+}
+
+.nav-links > a:hover {
+    border-bottom: 2px solid black;
+}
+
+.nav-outer > img {
+    width:150px;
+    height:auto;
+    padding: 0.5rem;
+}
+
+/* Footer styles */
+.footer-outer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #560417;
+    padding: 0.5rem;
+    font-family: "fustat", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.footer-outer p {
+    margin: 0.2rem 0;
+}
+
+
+/* Index main styles */
+.index-main-outer {
+    width:100%;
+    display: flex;
+    justify-content: center;
+    background-color: #1C1C1C;
+    padding: 1.5rem 1rem;
+}
+
+.index-main-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.index-main-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.index-main-text > h3 {
+    font-family: "athelas", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    font-size: 3rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.index-main-text > p {
+    font-family: "fustat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 1.1rem;
+    max-width: 500px;
+}
+
+.index-main-inner > img {
+    width: 100%;
+    height: auto;
+    max-width: 250px;
+}
+
+/* About main styles */
+.about-main-outer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #1C1C1C;
+    padding: 1rem;
+}
+
+.about-main-outer > ul {
+    font-family: "fustat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.about-main-outer > h1 {
+    display: flex;
+    justify-content: center;
+    font-family: "athelas", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    font-size: 3rem;
+    align-items: center;
+    text-align: center;
+}
+
+/* Contact main styles  */
+.contact-main-outer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #1C1C1C;
+    padding: 1rem;
+    align-items: center;
+    text-align: center;
+}
+
+.contact-main-outer > p {
+    font-family: "fustat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 1rem;
+}
+
+.contact-main-outer > h1 {
+    display: flex;
+    justify-content: center;
+    font-family: "athelas", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    font-size: 3rem;
+}
+
+
+/* Tablet sizing */
+@media (min-width: 768px) {
+
+    .nav-links {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .nav-outer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .index-main-inner {
+        flex-direction: row;
+        text-align: left;
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+        gap: 2rem;
+    }
+
+    .index-main-inner > img {
+        max-width: 300px;
+    }
+
+}
+
+/* Desktop Sizing */
+@media (min-width: 1024px) {
+
+    .index-main-outer {
+        padding: 2rem;
+    }
+
+    .index-main-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .index-main-text > h3 {
+        font-size: 3.5rem;
+    }
+
+    .index-main-text > p {
+        font-size: 1.2rem;
+    }
+}
